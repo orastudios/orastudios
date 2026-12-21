@@ -293,6 +293,17 @@ header.nav{
 }
 .urltag .ramp i{flex:1; background:var(--wistful); opacity:.55}
 
+
+/* ---------- photography ---------- */
+.shot{
+  border:1px solid var(--rule); background:rgba(38,13,8,.05); overflow:hidden;
+}
+.band-dark .shot{background:rgba(239,234,225,.05); border-color:var(--rule-light)}
+.shot img{display:block; width:100%; height:100%; object-fit:cover}
+.shot-wide{aspect-ratio:3/2; margin-top:clamp(28px,3.8vw,46px)}
+.shot-tall{aspect-ratio:3/4; margin-bottom:22px}
+.shot-visit{aspect-ratio:3/2; margin-bottom:18px}
+
 /* ---------- map ---------- */
 .map{
   border:1px solid var(--rule-light); margin-top:6px;
@@ -630,6 +641,12 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
       We&#39;re open seven days a week in Gatlin Square, Port St. Lucie.
     </p>
   </div>
+  <div class="wrap">
+    <div class="shot shot-wide">
+      <img src="images/reception.jpg" width="1600" height="1065" loading="lazy"
+           alt="The &#332;ra reception: a curved fluted oak desk against a deep burgundy wall, with numbered oak lockers and a curved bench beyond.">
+    </div>
+  </div>
 </section>
 
 <!-- ============ THE ROOMS ============ -->
@@ -640,6 +657,10 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
 
     <div class="split" style="margin-top:26px">
       <div class="room" style="border-top-color:var(--rule-light)">
+        <div class="shot shot-tall">
+          <img src="images/mat-room.jpg" width="1000" height="1333" loading="lazy"
+               alt="The heated mat room: a mirrored wall and light oak floor marked with class positions, with weighted balls and rings on oak shelves against a burgundy wall.">
+        </div>
         <span class="num" style="color:var(--copper)">Room 01</span>
         <h3>The heated room</h3>
         <p style="opacity:.82">
@@ -658,6 +679,10 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
       </div>
 
       <div class="room" style="border-top-color:var(--rule-light)">
+        <div class="shot shot-tall">
+          <img src="images/reformer-room.jpg" width="1000" height="1333" loading="lazy"
+               alt="The reformer room: a row of white reformers facing a wall of tall backlit arched mirrors, with a burgundy wall opposite and a brass globe chandelier overhead.">
+        </div>
         <span class="num" style="color:var(--copper)">Room 02</span>
         <h3>The reformer room</h3>
         <p style="opacity:.82">
@@ -880,6 +905,10 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
           with free parking directly in front of the unit. Walk in fifteen
           minutes early for your first class and we&#39;ll show you around.
         </p>
+        <div class="shot shot-visit">
+          <img src="images/storefront.jpg" width="1600" height="1066" loading="lazy"
+               alt="The &#332;ra Pilates Studios storefront at night, its illuminated wordmark above a lit entrance in Gatlin Square.">
+        </div>
         <div class="map">
           <!-- Swap the q= value if the pin lands off. Remove the filter in
                .map iframe if you'd rather show full-colour Google. -->
