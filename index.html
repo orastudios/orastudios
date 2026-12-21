@@ -75,7 +75,7 @@ body, body * {font-family:var(--body)}
 .nav-links a, .btn, .hero-mark, .hero-sub, .hero-line,
 .hero-meta div span,
 .room .num, .room h3, .fcard h3, .tagline,
-.cblock span, .page-nav a, .shot em, .render-note,
+.cblock span, .page-nav a,
 details.q summary, form label, .flinks a, .urltag b,
 .star, .logo, .logo-hero {
   font-family:var(--display);
@@ -293,26 +293,6 @@ header.nav{
 }
 .urltag .ramp i{flex:1; background:var(--wistful); opacity:.55}
 
-/* ---------- renders, integrated inline ---------- */
-/*  Swap any <em> placeholder for an image:
-      <img src="renders/reception.jpg" alt="Reception, ōra studios">
-    .shot crops for you, so aspect ratio doesn't matter.            */
-.shot{
-  background:rgba(38,13,8,.05); border:1px solid var(--rule);
-  display:flex; align-items:flex-end; overflow:hidden;
-}
-.shot:has(em){padding:16px}
-.band-dark .shot{background:rgba(239,234,225,.05); border-color:var(--rule-light)}
-.shot img{width:100%; height:100%; object-fit:cover}
-.shot em{
-  font-style:normal; font-family:var(--display); text-transform:uppercase;
-  font-size:9px; letter-spacing:.24em; opacity:.62;
-}
-.shot-wide{aspect-ratio:3/2; margin-top:clamp(24px,3.2vw,40px)}
-.shot-room{aspect-ratio:3/2; margin-bottom:18px}
-.shot-tall{aspect-ratio:3/4}
-.render-note{font-size:12px; opacity:.62; margin-top:12px; font-style:italic}
-
 /* ---------- map ---------- */
 .map{
   border:1px solid var(--rule-light); margin-top:6px;
@@ -380,6 +360,29 @@ header.nav{
   text-align:right; letter-spacing:.04em; margin-top:2px;
 }
 .pnote{font-size:12.5px; opacity:.66; margin-top:16px; line-height:1.6}
+
+.both-rooms{
+  border:1px solid var(--rule); background:rgba(38,13,8,.03);
+  padding:clamp(22px,3vw,34px); margin-top:clamp(26px,3.4vw,40px);
+  display:flex; flex-wrap:wrap; align-items:center; gap:clamp(18px,3vw,40px);
+}
+.both-rooms > div:first-child{flex:1 1 320px}
+.both-rooms .tagline{margin-bottom:10px}
+.both-rooms h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(16px,1.9vw,21px); letter-spacing:.12em; margin-bottom:8px;
+}
+.both-rooms p{font-size:14.5px; opacity:.78; margin:0}
+.both-rooms .br-price{
+  font-family:var(--display); font-size:clamp(28px,3.8vw,40px);
+  letter-spacing:.02em; color:var(--burgundy); line-height:1;
+}
+.both-rooms .br-price em{
+  display:block; font-family:var(--display); font-style:normal;
+  text-transform:uppercase; font-size:9.5px; letter-spacing:.24em;
+  opacity:.6; margin-top:10px; color:var(--rootbeer);
+}
+@media (max-width:900px){ .both-rooms{flex-direction:column; align-items:flex-start} }
 
 /* ---------- founders ---------- */
 .ftiers{
@@ -627,10 +630,6 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
       We&#39;re open seven days a week in Gatlin Square, Port St. Lucie.
     </p>
   </div>
-  <div class="wrap">
-    <div class="shot shot-wide"><img src="images/reception.jpg" alt="The ora studios reception: a curved fluted oak desk below the backlit ora wordmark, with glass walls on either side looking into the mat room and the reformer room." loading="lazy" width="1600" height="1073"></div>
-    <p class="render-note">Rendering. Photography coming soon.</p>
-  </div>
 </section>
 
 <!-- ============ THE ROOMS ============ -->
@@ -641,7 +640,6 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
 
     <div class="split" style="margin-top:26px">
       <div class="room" style="border-top-color:var(--rule-light)">
-<div class="shot shot-room"><img src="images/heated-room.jpg" alt="The heated mat room: two rows of black mats on a warm oak floor, each set with a rolled towel and a weighted ball, facing a mirrored wall. A deep burgundy wall behind holds oak shelves of weighted balls and Pilates rings." loading="lazy" width="1600" height="1067"></div>
         <span class="num" style="color:var(--copper)">Room 01</span>
         <h3>The heated room</h3>
         <p style="opacity:.82">
@@ -660,7 +658,6 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
       </div>
 
       <div class="room" style="border-top-color:var(--rule-light)">
-<div class="shot shot-room"><img src="images/reformer-room.jpg" alt="The reformer room: a row of oak-framed reformers along a wall of tall arched mirrors lit from within, with brass fixtures overhead and framed black-and-white Pilates photographs opposite." loading="lazy" width="1600" height="1067"></div>
         <span class="num" style="color:var(--copper)">Room 02</span>
         <h3>The reformer room</h3>
         <p style="opacity:.82">
@@ -700,62 +697,54 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
     <div class="intro-offer">
       <div class="io-main">
         <p class="tagline">First time at &#332;ra</p>
-        <h3>First Light &mdash; 3-Class Intro</h3>
+        <h3>The &#332;RA Intro &mdash; 3 Class Pack</h3>
         <p>
-          Three classes to try both rooms and find your instructor. Use them on
+          Three classes. Two studios. One introduction to &#332;ra. Use them on
           heated mat, reformer, or a mix of the two.
         </p>
       </div>
-      <div class="io-price">$75<em>Three classes &middot; first-timers only</em></div>
+      <div class="io-price">$69<em>Three classes &middot; first-timers only</em></div>
     </div>
 
     <div class="ptables">
       <div class="ptable">
-        <h3>Heated mat</h3>
-        <p class="sub">Classes</p>
-        <div class="prow"><span>Single class</span><b>$32</b></div>
-        <div class="prow"><span>5-Class Pack</span><b>$150<i>$30 / class</i></b></div>
-        <div class="prow"><span>10-Class Pack</span><b>$280<i>$28 / class</i></b></div>
+        <h3>Mat studio</h3>
+        <p class="sub">Drop in</p>
+        <div class="prow"><span>Single Session</span><b>$32</b></div>
         <p class="sub">Monthly</p>
-        <div class="prow"><span>4 classes a month</span><b>$109</b></div>
-        <div class="prow"><span>8 classes a month</span><b>$179</b></div>
-        <div class="prow"><span>Unlimited</span><b>$219</b></div>
+        <div class="prow"><span>Mat Essential &mdash; 4 a month</span><b>$109<i>$27 / class</i></b></div>
+        <div class="prow"><span>Mat Rhythm &mdash; 8 a month</span><b>$179<i>$22 / class</i></b></div>
       </div>
 
       <div class="ptable">
-        <h3>Reformer</h3>
-        <p class="sub">Classes</p>
-        <div class="prow"><span>Single class</span><b>$38</b></div>
-        <div class="prow"><span>5-Class Pack</span><b>$175<i>$35 / class</i></b></div>
-        <div class="prow"><span>10-Class Pack</span><b>$330<i>$33 / class</i></b></div>
+        <h3>Reformer studio</h3>
+        <p class="sub">Drop in</p>
+        <div class="prow"><span>Single Session</span><b>$38</b></div>
         <p class="sub">Monthly</p>
-        <div class="prow"><span>4 classes a month</span><b>$129</b></div>
-        <div class="prow"><span>8 classes a month</span><b>$189</b></div>
-        <div class="prow"><span>Unlimited</span><b>$259</b></div>
+        <div class="prow"><span>Reformer Essential &mdash; 4 a month</span><b>$129<i>$32 / class</i></b></div>
+        <div class="prow"><span>Reformer Rhythm &mdash; 8 a month</span><b>$209<i>$26 / class</i></b></div>
       </div>
     </div>
 
-    <div class="ptables" style="margin-top:clamp(26px,3.4vw,40px)">
-      <div class="ptable">
-        <h3>Both rooms</h3>
-        <div class="prow"><span>&#332;ra Unlimited Monthly</span><b>$299</b></div>
-        <p class="pnote">Every class in both rooms, one membership.</p>
+    <div class="both-rooms">
+      <div>
+        <p class="tagline">Unlimited</p>
+        <h3>Founders only, for now</h3>
+        <p>
+          Unlimited is currently available as a founding membership only &mdash;
+          mat $199, reformer $229, or both studios $269 a month, with your rate
+          locked for a year.
+        </p>
       </div>
-      <div class="ptable">
-        <h3>Private reformer</h3>
-        <div class="prow"><span>Private Reformer Session</span><b>$95</b></div>
-        <div class="prow"><span>Private Reformer 5-Pack</span><b>$425<i>$85 / session</i></b></div>
-        <p class="pnote">One-on-one with an instructor. Book at the front desk or by email.</p>
-      </div>
+      <a class="btn btn-fill" href="#founders">See founding rates</a>
     </div>
 
     <p class="pnote" style="margin-top:clamp(26px,3.4vw,38px)">
-      Class packs are valid 180 days from purchase. Cancel or reschedule free up
-      to 12 hours before class. Full policies are in our
+      Cancel or reschedule free up to 12 hours before class. Full policies are in our
       <a href="/terms.html" style="color:var(--burgundy)">Terms of Use</a>.
     </p>
 
-    <a class="btn btn-fill" style="margin-top:clamp(26px,3.4vw,38px)" href="/buy.html">See all options &amp; buy</a>
+    <a class="btn btn-fill" style="margin-top:clamp(22px,3vw,32px)" href="/buy.html">See all options &amp; buy</a>
   </div>
 </section>
 
@@ -775,33 +764,33 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
 
     <div class="ftiers">
       <div class="ftier">
-        <h3>Founders Mat Unlimited</h3>
+        <h3>Founding Unlimited Mat</h3>
         <div class="fprice">$199</div>
-        <p class="fwas">per month &middot; <s>$219</s> standard</p>
+        <p class="fwas">per month &middot; unlimited</p>
         <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
-          Every heated mat class, every day.
+          Unlimited mat classes &mdash; $20 more a month than eight.
         </p>
-        <p class="fspots">35 spots</p>
+        <p class="fspots"><span class="pending">[X]</span> of 35 left</p>
       </div>
 
       <div class="ftier">
-        <h3>Founders Reformer Unlimited</h3>
+        <h3>Founding Unlimited Reformer</h3>
         <div class="fprice">$229</div>
-        <p class="fwas">per month &middot; <s>$259</s> standard</p>
+        <p class="fwas">per month &middot; unlimited</p>
         <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
-          Every reformer class, every day.
+          Unlimited reformer classes &mdash; $20 more a month than eight.
         </p>
-        <p class="fspots">25 spots</p>
+        <p class="fspots"><span class="pending">[X]</span> of 25 left</p>
       </div>
 
       <div class="ftier">
-        <h3>Founders &#332;ra Unlimited</h3>
+        <h3>Founding Unlimited All-Access</h3>
         <div class="fprice">$269</div>
-        <p class="fwas">per month &middot; <s>$299</s> standard</p>
+        <p class="fwas">per month &middot; unlimited</p>
         <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
-          Both rooms, unlimited. Our best value.
+          Both studios, unlimited. Our best value.
         </p>
-        <p class="fspots">15 spots</p>
+        <p class="fspots"><span class="pending">[X]</span> of 15 left</p>
       </div>
     </div>
 
@@ -971,7 +960,7 @@ footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
         </details>
         <details class="q">
           <summary>How do memberships work?</summary>
-          <div class="a">Memberships are month to month with no minimum term and no early-termination fee. You can cancel any time before your renewal date, in the app, by email, or at the front desk. We also sell single classes and class packs if you&#39;d rather not commit &mdash; see <a href="#pricing" style="color:var(--burgundy)">pricing</a>.</div>
+          <div class="a">Memberships are month to month with no minimum term and no early-termination fee. You can cancel any time before your renewal date, in the app, by email, or at the front desk. If you&#39;re new, start with First Light &mdash; three classes for $69 &mdash; before choosing a membership. See <a href="#pricing" style="color:var(--burgundy)">pricing</a>.</div>
         </details>
         <details class="q">
           <summary>What should I bring?</summary>
