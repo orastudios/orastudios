@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ora studios | Heated Mat &amp; Reformer Pilates in Port St. Lucie</title>
+<meta name="description" content="Heated mat and reformer Pilates in Gatlin Square, Port St. Lucie. Two rooms, six days a week. Book a class or claim a founding membership.">
+
+<!-- ============================================================
+     FONTS — paste your Adobe Fonts web project <link> below.
+     Until then the stack falls back to the closest system faces.
+     ============================================================ -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#260D08">
+
+<link rel="stylesheet" href="https://use.typekit.net/vrh5ttl.css">
+
+<!-- Mariana Tek web integrations -->
+<script>
+    (function () {
+        var TENANT_NAME = 'orastudios';
+        var d = document;
+        var sA = ['polyfills', 'js'];
+        for (var i = 0; i < sA.length; i++) {
+            var s = d.createElement('script');
+            s.src = 'https://' + TENANT_NAME + '.marianaiframes.com/' + sA[i];
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+        }
+    })();
+</script>
+
+
+<style>
+:root{
+  --burgundy:#8D1914;
+  --rootbeer:#260D08;
+  --wistful:#FBE2A9;
+  --copper:#E27D44;
+  --ballet:#EFEAE1;      /* digital match to Ballet White OC-9 */
+  --ballet-hi:#F6F3EC;
+
+  --rule:rgba(38,13,8,.22);
+  --rule-light:rgba(239,234,225,.24);
+
+  --display:"eurostile-extended",sans-serif;
+  --body:"normalidad-text",sans-serif;
+
+  --gutter:clamp(20px,5vw,64px);
+  --measure:1120px;
+  --narrow:700px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:86px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none !important; transition:none !important}
+}
+body{
+  margin:0; background:var(--ballet); color:var(--rootbeer);
+  font-family:var(--body); font-size:16px; line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+
+/* nothing on this site renders in a system font */
+button, input, select, optgroup, option, textarea,
+h1,h2,h3,h4,h5,h6, p, a, li, td, th, label, summary, span, div, strong, b, em, i, small {
+  font-family:inherit;
+}
+body, body * {font-family:var(--body)}
+.display, .eyebrow, .sec-title, h2.sec-title, .mark, .mark small,
+.nav-links a, .btn, .hero-mark, .hero-sub, .hero-line,
+.hero-meta div span,
+.room .num, .room h3, .fcard h3, .tagline,
+.cblock span, .page-nav a,
+details.q summary, form label, .flinks a, .urltag b,
+.star, .logo, .logo-hero {
+  font-family:var(--display);
+}
+/* body copy stays in the text face even inside display-font containers */
+details.q .a, .lede, .small, p, .hours-row, form input, .hero-meta div strong,
+form textarea, form select, .fbot span {
+  font-family:var(--body);
+}
+
+a{color:inherit}
+/* ---------- accessibility ---------- */
+.skip{
+  position:absolute; left:-9999px; top:0; z-index:100;
+  background:var(--rootbeer); color:var(--ballet);
+  font-family:var(--display); text-transform:uppercase;
+  font-size:11px; letter-spacing:.2em; padding:14px 20px; text-decoration:none;
+}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--copper); outline-offset:3px}
+
+/* ---------- type ---------- */
+.eyebrow{
+  font-family:var(--display); text-transform:uppercase; font-size:11px;
+  letter-spacing:.34em; color:var(--burgundy); margin:0 0 13px;
+}
+.eyebrow.on-dark{color:var(--copper)}
+h2.sec-title{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  letter-spacing:.14em; font-size:clamp(22px,3.1vw,34px); line-height:1.16;
+  margin:0 0 16px;
+}
+h3{margin:0}
+p{margin:0 0 18px}
+p:last-child{margin-bottom:0}
+.lede{font-size:clamp(16px,1.45vw,18.5px); line-height:1.72}
+.small{font-size:13.5px; line-height:1.6}
+.dim{opacity:.74}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--measure); margin:0 auto; padding:0 var(--gutter)}
+.wrap-narrow{max-width:var(--narrow); margin:0 auto; padding:0 var(--gutter)}
+section{padding:clamp(44px,5.8vw,76px) 0}
+.band-dark{background:var(--rootbeer); color:var(--ballet)}
+.band-dark .sec-title{color:var(--ballet)}
+
+/* curved section edges — the dark blocks are scooped, not squared */
+.curve-out{position:relative; padding-bottom:clamp(78px,9vw,124px)}
+section.hero.curve-out{padding-bottom:clamp(84px,9.5vw,132px)}
+.curve-out > .curve{
+  position:absolute; left:0; right:0; bottom:-1px;
+  width:100%; height:clamp(42px,5.8vw,94px);
+  display:block; pointer-events:none; z-index:2;
+}
+.center{text-align:center}
+.split{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,3.6vw,48px); align-items:start}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-block; font-family:var(--display); text-transform:uppercase;
+  font-size:10.5px; letter-spacing:.2em; text-decoration:none;
+  padding:13px 24px; border:1px solid var(--rootbeer); background:transparent;
+  color:inherit; cursor:pointer; transition:background .18s ease,color .18s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--rootbeer); color:var(--ballet)}
+.btn-fill{background:var(--burgundy); border-color:var(--burgundy); color:var(--ballet)}
+.btn-fill:hover,.btn-fill:focus-visible{background:var(--rootbeer); border-color:var(--rootbeer)}
+.btn-light{border-color:var(--ballet); color:var(--ballet)}
+.btn-light:hover,.btn-light:focus-visible{background:var(--ballet); color:var(--rootbeer)}
+
+
+/* ---------- logo ---------- */
+.logo{
+  height:19px; width:auto; aspect-ratio:721.22/230.68;
+  fill:currentColor; display:block; flex:none;
+}
+.lockup{
+  height:40px; width:auto; aspect-ratio:783.22/325.57;
+  fill:var(--burgundy); color:var(--burgundy); display:block; flex:none;
+}
+footer .lockup{fill:var(--ballet); color:var(--ballet)}
+footer .lockup{height:52px}
+@media (max-width:520px){ .lockup{height:34px} }
+.logo-hero{
+  height:clamp(58px,13.5vw,152px); width:auto; aspect-ratio:721.22/230.68;
+  fill:currentColor; display:block;
+}
+.hero-mark{line-height:0}
+
+/* ---------- nav ---------- */
+header.nav{
+  position:sticky; top:0; z-index:50;
+  background:rgba(239,234,225,.94);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--rule);
+}
+.nav-in{
+  max-width:var(--measure); margin:0 auto; padding:0 var(--gutter);
+  height:84px; display:flex; align-items:center; justify-content:space-between;
+  gap:20px; flex-wrap:nowrap; white-space:nowrap;
+}
+.mark{
+  font-family:var(--display); font-size:23px; letter-spacing:.06em;
+  text-decoration:none; line-height:1; display:inline-flex; align-items:baseline; gap:.5ch;
+}
+.mark small{
+  font-size:8.5px; letter-spacing:.36em; text-transform:uppercase;
+  opacity:.78; transform:translateY(-1px);
+}
+.nav-links{display:flex; align-items:center; gap:clamp(14px,1.7vw,26px); flex-wrap:nowrap}
+.nav-links a{
+  font-family:var(--display); text-transform:uppercase;
+  font-size:clamp(8.5px,.72vw,10px); letter-spacing:.14em;
+  text-decoration:none; padding:6px 0; white-space:nowrap;
+  border-bottom:1px solid transparent;
+}
+.nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:var(--burgundy)}
+.nav-in > .btn{font-size:9.5px; letter-spacing:.16em; padding:11px 18px; white-space:nowrap}
+.nav-toggle{display:none; background:none; border:0; padding:8px; cursor:pointer; color:inherit}
+.nav-toggle span{display:block; width:22px; height:1px; background:currentColor; margin:5px 0}
+
+/* ---------- hero ---------- */
+.hero{
+  background:var(--rootbeer); color:var(--ballet);
+  padding:clamp(60px,9.5vw,116px) 0 clamp(44px,5.6vw,70px);
+}
+.hero-mark{
+  font-family:var(--display); text-transform:lowercase;
+  font-size:clamp(78px,19vw,215px); line-height:.84; letter-spacing:-.005em;
+  margin:0 0 10px;
+}
+.hero-sub{
+  font-family:var(--display); text-transform:uppercase;
+  font-size:clamp(10px,1.35vw,13px); letter-spacing:.42em;
+  color:var(--wistful); margin:0 0 clamp(24px,3.2vw,38px);
+}
+.hero-line{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(17px,2.5vw,30px); letter-spacing:.1em; line-height:1.34;
+  max-width:19ch; margin:0 0 28px;
+}
+.hero-body{max-width:44ch; margin:0 0 38px; opacity:.86}
+.hero-cta{display:flex; flex-wrap:wrap; gap:14px; align-items:center}
+.hero-meta{
+  margin-top:clamp(30px,4.2vw,50px); padding-top:18px;
+  border-top:1px solid var(--rule-light);
+  display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+}
+.hero-meta div span{
+  display:block; font-family:var(--display); text-transform:uppercase;
+  font-size:9.5px; letter-spacing:.26em; color:var(--copper); margin-bottom:8px;
+}
+.hero-meta div strong{font-family:var(--body); font-weight:400; font-size:15px; letter-spacing:0; line-height:1.5}
+
+/* ============================================================
+   GRAPHIC ELEMENTS
+   Four-point star lattice, star accents, circle badges, url tag.
+   Dial the pattern up or down with --star-op below. 0 turns it off.
+   ============================================================ */
+:root{
+  --star-op:.04;          /* lattice opacity on dark bands */
+  --star-op-light:.05;     /* lattice opacity on ballet white */
+}
+
+/* --- lattice texture --- */
+.lattice{position:relative; isolation:isolate}
+.lattice::before{
+  content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+  opacity:var(--star-op);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='%238D1914'%3E%3Crect x='94' y='0' width='12' height='200'/%3E%3Crect x='0' y='94' width='200' height='12'/%3E%3Cpath d='M100,34 Q104,96 166,100 Q104,104 100,166 Q96,104 34,100 Q96,96 100,34 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:clamp(150px,15vw,230px);
+  background-position:center top;
+}
+.lattice > *{position:relative; z-index:1}
+.lattice-light::before{
+  opacity:var(--star-op-light);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='%23260D08'%3E%3Crect x='94' y='0' width='12' height='200'/%3E%3Crect x='0' y='94' width='200' height='12'/%3E%3Cpath d='M100,34 Q104,96 166,100 Q104,104 100,166 Q96,104 34,100 Q96,96 100,34 Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+/* fade the lattice out rather than cutting it hard at the section edge */
+.lattice-fade::before{
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 46%,transparent 92%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 46%,transparent 92%);
+}
+
+/* --- star glyph, used as a mark beside labels --- */
+.star{
+  display:inline-block; width:.72em; height:.72em; vertical-align:baseline;
+  margin-right:.85em; flex:none;
+}
+.star svg{display:block; width:100%; height:100%; fill:currentColor}
+.eyebrow{display:flex; align-items:center}
+.eyebrow.center-mark{justify-content:center}
+
+/* --- circle badge --- */
+.badge{
+  width:44px; height:44px; border:1px solid currentColor; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  opacity:.55; margin-bottom:20px;
+}
+.badge svg{width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.2}
+
+/* --- url tag with ramp --- */
+.urltag{
+  display:inline-flex; align-items:stretch; gap:0;
+  border:1px solid var(--rule-light); height:34px; max-width:280px; width:100%;
+}
+.urltag .urltext{
+  font-family:var(--display); text-transform:lowercase; font-weight:400;
+  font-size:11px; letter-spacing:.12em; padding:0 14px;
+  display:flex; align-items:center; white-space:nowrap; opacity:.8;
+}
+.urltag .ramp{
+  flex:1; display:flex; align-items:flex-end; gap:2px;
+  padding:6px 8px 6px 0; overflow:hidden;
+}
+.urltag .ramp i{flex:1; background:var(--wistful); opacity:.55}
+
+
+/* ---------- photography ---------- */
+.shot{
+  border:1px solid var(--rule); background:rgba(38,13,8,.05); overflow:hidden;
+}
+.band-dark .shot{background:rgba(239,234,225,.05); border-color:var(--rule-light)}
+.shot img{display:block; width:100%; height:100%; object-fit:cover}
+.shot-wide{aspect-ratio:3/2; margin-top:clamp(28px,3.8vw,46px)}
+.shot-tall{aspect-ratio:3/4; margin-bottom:22px}
+.shot-visit{aspect-ratio:3/2; margin-bottom:18px}
+
+/* ---------- map ---------- */
+.map{
+  border:1px solid var(--rule-light); margin-top:6px;
+  aspect-ratio:16/10; width:100%; overflow:hidden;
+}
+.map iframe{
+  display:block; width:100%; height:100%; border:0;
+  filter:grayscale(.55) sepia(.22) contrast(.94) brightness(.96);
+}
+
+
+.pending{
+  background:rgba(226,125,68,.18); color:var(--copper);
+  padding:1px 7px; border-radius:2px; white-space:nowrap;
+  font-family:var(--display); font-size:.86em; letter-spacing:.06em;
+}
+
+/* ---------- pricing ---------- */
+.intro-offer{
+  border:1px solid var(--rule); padding:clamp(24px,3.4vw,38px);
+  display:flex; flex-wrap:wrap; align-items:center; gap:clamp(18px,3vw,40px);
+  margin-top:clamp(26px,3.4vw,40px);
+}
+.intro-offer .io-main{flex:1 1 320px}
+.intro-offer .tagline{margin-bottom:10px}
+.intro-offer h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(17px,2.1vw,23px); letter-spacing:.12em; margin-bottom:10px;
+}
+.intro-offer p{font-size:14.5px; opacity:.78; margin:0; max-width:46ch}
+.intro-offer .io-price{
+  font-family:var(--display); font-size:clamp(32px,4.4vw,46px);
+  letter-spacing:.02em; color:var(--burgundy); line-height:1;
+}
+.intro-offer .io-price em{
+  display:block; font-family:var(--display); font-style:normal;
+  text-transform:uppercase; font-size:9.5px; letter-spacing:.24em;
+  opacity:.6; margin-top:10px; color:var(--rootbeer);
+}
+
+.ptables{
+  display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,4.4vw,64px);
+  margin-top:clamp(34px,4.6vw,58px);
+}
+.ptable h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(15px,1.8vw,19px); letter-spacing:.14em;
+  padding-bottom:14px; border-bottom:1px solid var(--rule); margin-bottom:0;
+}
+.ptable .sub{
+  font-family:var(--display); text-transform:uppercase; font-size:9.5px;
+  letter-spacing:.24em; color:var(--burgundy); margin:14px 0 2px;
+}
+.prow{
+  display:flex; justify-content:space-between; align-items:baseline; gap:18px;
+  padding:11px 0; border-bottom:1px solid var(--rule);
+}
+.prow span{font-size:14px}
+.prow b{
+  font-family:var(--display); font-weight:400; font-size:15px;
+  letter-spacing:.02em; white-space:nowrap;
+}
+.prow i{
+  font-style:normal; font-size:11px; opacity:.6; display:block;
+  text-align:right; letter-spacing:.04em; margin-top:2px;
+}
+.pnote{font-size:12.5px; opacity:.66; margin-top:16px; line-height:1.6}
+
+.both-rooms{
+  border:1px solid var(--rule); background:rgba(38,13,8,.03);
+  padding:clamp(22px,3vw,34px); margin-top:clamp(26px,3.4vw,40px);
+  display:flex; flex-wrap:wrap; align-items:center; gap:clamp(18px,3vw,40px);
+}
+.both-rooms > div:first-child{flex:1 1 320px}
+.both-rooms .tagline{margin-bottom:10px}
+.both-rooms h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(16px,1.9vw,21px); letter-spacing:.12em; margin-bottom:8px;
+}
+.both-rooms p{font-size:14.5px; opacity:.78; margin:0}
+.both-rooms .br-price{
+  font-family:var(--display); font-size:clamp(28px,3.8vw,40px);
+  letter-spacing:.02em; color:var(--burgundy); line-height:1;
+}
+.both-rooms .br-price em{
+  display:block; font-family:var(--display); font-style:normal;
+  text-transform:uppercase; font-size:9.5px; letter-spacing:.24em;
+  opacity:.6; margin-top:10px; color:var(--rootbeer);
+}
+@media (max-width:900px){ .both-rooms{flex-direction:column; align-items:flex-start} }
+
+/* ---------- founders ---------- */
+.ftiers{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,2.4vw,28px); margin-top:clamp(28px,3.6vw,44px);
+}
+.ftier{
+  border:1px solid var(--rule-light); padding:clamp(22px,2.8vw,32px);
+  display:flex; flex-direction:column;
+}
+.ftier h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(14px,1.6vw,17px); letter-spacing:.13em; line-height:1.4;
+  margin-bottom:14px;
+}
+.ftier > p:last-of-type{margin-bottom:0}
+.ftier .fprice{
+  font-family:var(--display); font-size:clamp(28px,3.6vw,38px);
+  letter-spacing:.02em; color:var(--wistful); line-height:1; margin-bottom:6px;
+}
+.ftier .fwas{
+  font-size:12.5px; opacity:.6; margin-bottom:18px;
+}
+.ftier .fwas s{opacity:.85}
+.fterms{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(18px,3vw,40px);
+  margin-top:clamp(30px,4vw,48px); padding-top:26px;
+  border-top:1px solid var(--rule-light);
+}
+.fterms div span{
+  display:block; font-family:var(--display); text-transform:uppercase;
+  font-size:9.5px; letter-spacing:.24em; color:var(--copper); margin-bottom:10px;
+}
+.fterms div p{font-size:13.5px; opacity:.84; margin:0; line-height:1.62}
+
+@media (max-width:900px){
+  .ptables,.ftiers,.fterms{grid-template-columns:1fr}
+  .intro-offer{flex-direction:column; align-items:flex-start}
+}
+
+/* ---------- rooms ---------- */
+.room{border-top:1px solid var(--rule); padding-top:26px}
+.room .num{
+  font-family:var(--display); font-size:10px; letter-spacing:.28em;
+  color:var(--burgundy); text-transform:uppercase; margin-bottom:16px; display:block;
+}
+.room h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(18px,2.2vw,24px); letter-spacing:.12em; margin-bottom:16px;
+}
+
+/* ---------- forms ---------- */
+.forms{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,3.4vw,46px)}
+.fcard{border-top:1px solid var(--rule); padding-top:24px}
+.fcard h3{
+  font-family:var(--display); text-transform:uppercase; font-weight:400;
+  font-size:clamp(17px,2.1vw,23px); letter-spacing:.12em; margin-bottom:12px;
+}
+.fcard > p{font-size:14.5px; opacity:.74; margin-bottom:28px; max-width:38ch}
+.tagline{
+  font-family:var(--display); text-transform:uppercase; font-size:9.5px;
+  letter-spacing:.26em; color:var(--burgundy); margin:0 0 14px;
+}
+form .f{margin-bottom:18px}
+form label{
+  display:block; font-family:var(--display); text-transform:uppercase;
+  font-size:9.5px; letter-spacing:.24em; margin-bottom:9px; opacity:.72;
+}
+form input,form textarea,form select{
+  width:100%; background:transparent; border:0; border-bottom:1px solid var(--rule);
+  color:inherit; font-family:var(--body); font-size:15px; padding:9px 0;
+}
+form input:focus,form textarea:focus,form select:focus{
+  outline:none; border-bottom-color:var(--copper);
+}
+form textarea{resize:vertical; min-height:76px}
+.formnote{font-size:12px; opacity:.72; margin-top:16px}
+
+/* ---------- visit ---------- */
+.cblock{border-top:1px solid var(--rule-light); padding-top:17px; margin-bottom:24px}
+.cblock span{
+  display:block; font-family:var(--display); text-transform:uppercase;
+  font-size:9.5px; letter-spacing:.26em; color:var(--copper); margin-bottom:10px;
+}
+.cblock p,.cblock a{font-size:14.5px; margin:0; text-decoration:none}
+.cblock a:hover{color:var(--wistful)}
+.hours-row{
+  display:flex; justify-content:space-between; gap:20px;
+  padding:11px 0; border-bottom:1px solid var(--rule-light); font-size:14px;
+}
+
+/* ---------- faq ---------- */
+.faq-cols{display:grid; grid-template-columns:1fr 1fr; gap:0 clamp(28px,4vw,56px); margin-top:26px}
+details.q{border-bottom:1px solid var(--rule)}
+details.q summary{
+  list-style:none; cursor:pointer; padding:19px 30px 19px 0; position:relative;
+  font-family:var(--display); text-transform:uppercase; font-size:12px;
+  letter-spacing:.12em; line-height:1.5;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"+"; position:absolute; right:2px; top:18px;
+  font-family:var(--display); font-size:15px; color:var(--burgundy);
+}
+details.q[open] summary::after{content:"–"}
+details.q .a{padding:0 30px 22px 0; font-size:14px; opacity:.82}
+
+/* ---------- footer ---------- */
+footer{background:var(--rootbeer); color:var(--ballet); padding:44px 0 32px}
+.fgrid{display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap; align-items:flex-start}
+.flinks{display:grid; grid-template-columns:repeat(2,minmax(110px,auto)); gap:9px 40px}
+.flinks a{
+  font-family:var(--display); text-transform:uppercase; font-size:10px;
+  letter-spacing:.2em; text-decoration:none; opacity:.85;
+}
+.flinks a:hover{opacity:1; color:var(--wistful)}
+.fbot{
+  margin-top:42px; padding-top:22px; border-top:1px solid var(--rule-light);
+  display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  font-size:11.5px; opacity:.66;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav-links{
+    display:none; position:absolute; top:84px; left:0; right:0;
+    background:var(--ballet); border-bottom:1px solid var(--rule);
+    flex-direction:column; align-items:flex-start; gap:0; padding:8px var(--gutter) 20px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 0; width:100%; border-bottom:1px solid var(--rule)}
+  .nav-toggle{display:block}
+  .nav .btn{display:none}
+
+  .split,.forms,.faq-cols{grid-template-columns:1fr}
+  .faq-cols{gap:0}
+  .hero-meta{grid-template-columns:1fr; gap:20px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ora-mark" viewBox="0 0 721.22 230.68" fill="currentColor">
+    <path d="M284.91,42.08h5.67c21.29,0,38.55,17.26,38.55,38.55h0c6.04-12.34,15.87-21.85,29.48-28.53,13.61-6.67,29.98-10.02,49.14-10.02h54.43v35.53h-61.61c-23.43,0-40.95,4.35-52.53,13.04-11.59,8.69-17.38,23.24-17.38,43.66v96.38h-45.74V42.08Z"/>
+    <path d="M456.11,177.77c0-18.35,6.54-54.54,88.82-55.18l131.53-1.13s5.09-25.31-21.17-39.61c-14.11-7.68-35.4-11.53-63.87-11.53-24.19,0-43.53,2.65-58.01,7.94-14.49,5.3-23.38,14.12-26.65,26.46h-43.84c3.78-20.65,16.06-36.41,36.85-47.24,20.79-10.83,51.34-16.25,91.65-16.25,43.59,0,76.16,6.23,97.7,18.71,16.16,9.35,26.26,20.93,30.3,37.51,2.52,10.35,21.96,132.32-160.13,132.32-19.91,0-36.54-1.39-49.89-4.16-37.83-7.84-53.29-27.01-53.29-47.83ZM568.36,200.28c15.12,0,29.29-1,42.52-3.02,75.43-11.52,65.58-51.61,65.58-51.61l-117.92.76c-40.8.54-57.07,10.05-57.07,27.97,0,0-6.74,25.91,66.9,25.91Z"/>
+    <path d="M136.13,41.53c22.94.02,42.9,2.74,59.9,8.16,17.01,5.43,31.24,12.55,42.7,21.38,11.46,8.82,20.02,18.87,25.68,30.14,5.66,11.27,8.49,22.79,8.48,34.58,0,11.79-2.85,23.36-8.53,34.7-5.68,11.35-14.25,21.43-25.72,30.23-11.47,8.81-25.71,15.92-42.73,21.32-17.01,5.4-36.98,8.1-59.91,8.08-20.41-.01-38.98-2.3-55.74-6.85-16.75-4.55-31.05-10.93-42.89-19.15-11.83-8.21-21.02-18.12-27.57-29.75C3.26,162.75,0,149.87,0,135.73c0-14.15,3.3-27.02,9.85-38.63,6.56-11.6,15.77-21.51,27.61-29.71,11.85-8.2,26.15-14.56,42.92-19.09,16.76-4.53,35.34-6.79,55.75-6.77ZM239.77,108.87c-4.47-8.22-11.68-14.82-21.64-19.79-9.95-4.97-21.19-8.54-33.73-10.73-12.53-2.18-25.68-3-39.44-2.47-13.76.54-26.46,2.35-38.1,5.44-11.86,2.94-23.22,7.28-34.08,13-10.86,5.73-20.04,12.24-27.54,19.52-7.5,7.29-12.71,15.08-15.62,23.37-2.92,8.3-2.14,16.56,2.33,24.78,4.25,8.07,11.35,14.63,21.3,19.67,9.96,5.05,21.26,8.66,33.9,10.84,12.64,2.18,25.8,3.01,39.44,2.47,13.65-.53,26.3-2.27,37.94-5.21,11.64-3.09,22.95-7.51,33.92-13.23,10.97-5.73,20.21-12.28,27.71-19.64,7.51-7.36,12.72-15.19,15.63-23.49,2.92-8.29,2.25-16.47-2-24.54Z"/>
+    <path d="M90.64,17.87L180.52.09c2.74-.54,5.29,1.55,5.29,4.35v17.79c0,2.45-1.98,4.43-4.43,4.43h-89.88c-5.36,0-6.11-7.74-.86-8.78Z"/>
+  </symbol>
+  <symbol id="ora-lockup" viewBox="0 0 783.22 325.57">
+<g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <g>
+        <path d="M309.4,45.7h6.16c23.12,0,41.86,18.74,41.86,41.86h0c6.56-13.4,17.24-23.73,32.01-30.99,14.78-7.25,32.56-10.88,53.36-10.88h59.11v38.58h-66.91c-25.45,0-44.47,4.72-57.05,14.16-12.59,9.44-18.88,25.24-18.88,47.41v104.66h-49.67V45.7Z"/>
+        <path d="M495.32,193.05c0-19.93,7.1-59.23,96.46-59.92l142.83-1.23s5.53-27.48-22.99-43.01c-15.33-8.35-38.45-12.52-69.37-12.52-26.27,0-47.27,2.87-63,8.62-15.74,5.75-25.39,15.33-28.94,28.73h-47.61c4.1-22.43,17.44-39.54,40.02-51.31,22.57-11.76,55.75-17.65,99.53-17.65,47.34,0,82.71,6.77,106.1,20.32,17.55,10.16,28.52,22.73,32.9,40.73,2.74,11.24,23.84,143.69-173.89,143.69-21.62,0-39.68-1.51-54.18-4.51-41.08-8.52-57.87-29.34-57.87-51.94ZM617.23,217.49c16.42,0,31.81-1.09,46.17-3.28,81.91-12.51,71.21-56.05,71.21-56.05l-128.06.82c-44.31.59-61.98,10.91-61.98,30.37,0,0-7.32,28.13,72.65,28.13Z"/>
+        <path d="M147.83,45.11c24.91.02,46.59,2.98,65.05,8.86,18.47,5.89,33.93,13.63,46.37,23.21,12.45,9.58,21.74,20.49,27.89,32.73,6.15,12.23,9.22,24.75,9.21,37.55,0,12.8-3.1,25.36-9.26,37.68-6.17,12.32-15.47,23.27-27.93,32.83-12.45,9.57-27.93,17.29-46.4,23.15-18.47,5.87-40.16,8.79-65.06,8.77-22.16-.02-42.34-2.49-60.53-7.44-18.2-4.94-33.72-11.87-46.58-20.79-12.85-8.92-22.83-19.68-29.94-32.3C3.54,176.75-.01,162.76,0,147.4c.01-15.36,3.58-29.34,10.7-41.95,7.13-12.6,17.12-23.36,29.98-32.26,12.87-8.9,28.4-15.81,46.61-20.73,18.2-4.92,38.38-7.37,60.54-7.35ZM260.39,118.23c-4.85-8.93-12.68-16.09-23.5-21.49-10.81-5.39-23.02-9.27-36.63-11.65-13.61-2.37-27.88-3.26-42.83-2.68-14.95.58-28.74,2.55-41.38,5.91-12.88,3.19-25.22,7.9-37.01,14.12-11.79,6.22-21.76,13.29-29.91,21.2-8.14,7.91-13.8,16.37-16.97,25.37-3.17,9.01-2.32,17.98,2.53,26.91,4.61,8.76,12.33,15.89,23.13,21.36,10.81,5.48,23.09,9.41,36.81,11.77,13.73,2.37,28.01,3.26,42.83,2.68,14.83-.58,28.56-2.46,41.2-5.66,12.65-3.36,24.92-8.15,36.83-14.37,11.92-6.22,21.94-13.33,30.09-21.33,8.15-7.99,13.81-16.5,16.97-25.5,3.17-9.01,2.44-17.89-2.17-26.65Z"/>
+        <path d="M98.44,19.41L196.05.09c2.97-.59,5.75,1.69,5.75,4.72v19.32c0,2.66-2.15,4.81-4.81,4.81h-97.61c-5.82,0-6.64-8.4-.93-9.53Z"/>
+      </g>
+      <g>
+        <path d="M127.98,312.67c.08,1.89.85,3.07,2.27,4.22,5.59,4.51,24.78,3.86,31.96,3.02,3.37-.4,10.33-1.45,10.25-5.88-.07-3.68-5.06-4.07-7.84-4.37-10.66-1.13-21.6.06-32.23-1.55-6.5-.99-12.79-3.84-9.69-11.71,3.57-9.06,27.59-8.97,35.58-8.15,7.33.75,18.81,3.1,17.95,12.67-1.26-.11-4.48.28-5.43-.45-.38-.29-.4-1.45-.68-2.04-.97-2.05-2.97-3.03-5.05-3.7-7.12-2.29-25.85-2.31-32.79.4-2.88,1.12-6.4,4.24-2.79,6.82,3.97,2.84,18.39,2.03,23.67,2.27s16.42.38,20.95,2.58c6.22,3.02,5.55,11.31-.09,14.68-8.74,5.24-33.09,5.03-42.6,1.76-5.18-1.78-8.98-4.63-9.19-10.56h5.73Z"/>
+        <path d="M625.74,312.62c.08,1.89.85,3.07,2.27,4.22,5.59,4.51,24.78,3.86,31.96,3.02,3.37-.4,10.33-1.45,10.25-5.88-.07-3.68-5.06-4.07-7.84-4.37-10.66-1.13-21.6.06-32.23-1.55-6.5-.99-12.79-3.84-9.69-11.71,3.57-9.06,27.59-8.97,35.58-8.15,7.33.75,18.81,3.1,17.95,12.67-1.26-.11-4.48.28-5.43-.45-.38-.29-.4-1.45-.68-2.04-.97-2.05-2.97-3.03-5.05-3.7-7.12-2.29-25.85-2.31-32.79.4-2.88,1.12-6.4,4.24-2.79,6.82,3.97,2.84,18.39,2.03,23.67,2.27,5.32.24,16.42.38,20.95,2.58,6.22,3.02,5.55,11.31-.09,14.68-8.74,5.24-33.09,5.03-42.6,1.76-5.18-1.78-8.98-4.63-9.19-10.56h5.73Z"/>
+        <path d="M555.95,288.02c10.25-.58,27.06.9,33.31,10.25,5.15,7.7,2.34,17-5.22,21.76-13.18,8.31-54.55,8.88-56.38-12.05-1.3-14.9,16.79-19.32,28.29-19.97ZM557.15,293.15c-8.84.42-24.59,3.08-23.13,15.11,1.51,12.5,26.26,12.69,35.33,11.26,5.95-.94,15.07-4.11,16.15-11,2.18-13.94-18.81-15.82-28.34-15.37Z"/>
+        <path d="M392.22,324.43v-35.59c9.6.36,19.55-.48,29.11,0,11.63.59,25.44,4.28,24.9,18.56-.47,12.46-10.83,16.03-21.57,17.04h-32.44ZM398.25,319.3c8.18-.36,16.76.47,24.9.01,7.76-.44,16.75-2.85,17.04-12.22.25-7.97-6.54-11.48-13.48-12.49-9.26-1.35-19.11-.3-28.46-.64v25.34Z"/>
+        <path d="M304.74,288.84v20.96c0,1.73,2.3,4.9,3.64,6.01,7.03,5.76,28.01,5.76,35.48.84,1.83-1.21,4.92-4.93,4.92-7.15v-20.66h6.03v20.06c0,7.65-6.94,12.89-13.58,14.78-12.83,3.65-42.83,3.4-42.83-15.68v-19.15h6.33Z"/>
+        <polygon points="263.72 288.84 263.72 293.97 240.65 293.97 240.19 294.42 240.19 324.43 234.16 324.43 234.16 293.97 210.63 293.97 210.63 288.84 263.72 288.84"/>
+        <rect x="483.92" y="288.84" width="6.03" height="35.59"/>
+      </g>
+    </g>
+  </g>
+  </symbol>
+</svg>
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="mark" href="#top"><svg class="lockup" role="img" aria-label="ora studios, home"><use href="#ora-lockup"/></svg></a>
+    <nav class="nav-links" id="menu">
+      <a href="#rooms">Classes</a>
+      <a href="/schedule.html">Schedule</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#founders">Founders</a>
+      <a href="#visit">Visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-fill" href="/schedule.html">Book a class</a>
+    <button class="nav-toggle" id="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<main id="main">
+<section class="hero lattice lattice-fade curve-out" id="top">
+  <div class="wrap">
+    <h1 class="hero-mark"><svg class="logo-hero" role="img" aria-label="ora"><use href="#ora-mark"/></svg></h1>
+    <p class="hero-sub">Heated mat &amp; reformer pilates · Port St. Lucie</p>
+
+    <p class="hero-line">Your best hour starts here.</p>
+    <p class="hero-body">
+      Thoughtfully designed. Beautifully challenging. Built to become the hour
+      you&#39;ll look forward to most.
+    </p>
+
+    <div class="hero-cta">
+      <a class="btn btn-fill" href="/schedule.html">Book a class</a>
+      <a class="btn btn-light" href="#founders">Claim a founding spot</a>
+    </div>
+
+    <div class="hero-meta">
+      <div><span>Now open</span><strong>Six days a week</strong></div>
+      <div><span>Location</span><strong>Gatlin Square<br>Port St. Lucie</strong></div>
+      <div><span>Experience</span><strong>Heated mat<br>Reformer</strong></div>
+    </div>
+  </div>
+  <svg class="curve" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,120 L0,92 Q720,26 1440,92 L1440,120 Z" fill="#EFEAE1"/>
+  </svg>
+</section>
+
+<!-- ============ WHAT'S COMING ============ -->
+<section id="coming">
+  <div class="wrap-narrow center">
+    <p class="eyebrow center-mark"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>The studio</p>
+    <h2 class="sec-title">Two rooms. One standard.</h2>
+    <p class="lede">
+      Ora means hour. That&#39;s the whole idea &mdash; one hour that belongs to you.
+    </p>
+    <p class="lede" style="margin-top:18px">
+      Some days you want the heat. Some days you want the reformer. Two rooms
+      under one roof means you&#39;re never choosing between studios, only how you
+      want to move that day.
+    </p>
+    <p class="lede" style="margin-top:18px">
+      Same instruction, same welcome, whichever door you walk through.
+    </p>
+    <p class="lede" style="margin-top:18px">
+      Six days a week in Gatlin Square, Port St. Lucie.
+    </p>
+  </div>
+  <div class="wrap">
+    <div class="shot shot-wide">
+      <img src="images/reception.jpg" width="1600" height="1065" loading="lazy"
+           alt="The Ora reception: a curved fluted oak desk against a deep burgundy wall, with numbered oak lockers and a curved bench beyond.">
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE ROOMS ============ -->
+<section id="rooms" class="band-dark curve-out">
+  <div class="wrap">
+    <p class="eyebrow on-dark"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>The rooms</p>
+    <h2 class="sec-title">Heat and springs</h2>
+
+    <div class="split" style="margin-top:26px">
+      <div class="room" style="border-top-color:var(--rule-light)">
+        <div class="shot shot-tall">
+          <img src="images/mat-room.jpg" width="1000" height="1333" loading="lazy"
+               alt="The heated mat room: a mirrored wall and light oak floor marked with class positions, with weighted balls and rings on oak shelves against a burgundy wall.">
+        </div>
+        <span class="num" style="color:var(--copper)">Room 01</span>
+        <h3>The heated room</h3>
+        <p style="opacity:.82">
+          Built for movement that leaves you feeling lighter than when you
+          walked in.
+        </p>
+        <p style="opacity:.82">
+          Our heated mat room uses infrared panels instead of forced hot air,
+          warming your body more evenly for a comfortable, deep sweat. Expect a
+          mix of classical and contemporary Pilates with props when the class
+          calls for them.
+        </p>
+        <p style="opacity:.82">
+          Bring your own mat and towel. Cold water throughout, and a cold towel
+          waiting when you&#39;re done.
+        </p>
+      </div>
+
+      <div class="room" style="border-top-color:var(--rule-light)">
+        <div class="shot shot-tall">
+          <img src="images/reformer-room.jpg" width="1000" height="1333" loading="lazy"
+               alt="The reformer room: a row of white reformers facing a wall of tall backlit arched mirrors, with a burgundy wall opposite and a brass globe chandelier overhead.">
+        </div>
+        <span class="num" style="color:var(--copper)">Room 02</span>
+        <h3>The reformer room</h3>
+        <p style="opacity:.82">
+          Precision. Strength. Control.
+        </p>
+        <p style="opacity:.82">
+          Nine reformers. Small classes. Instructors who actually know your name
+          and have time to coach you.
+        </p>
+        <p style="opacity:.82">
+          Whether it's your very first class or you've spent years on the
+          carriage, you'll find classes that meet you where you are and keep you
+          coming back.
+        </p>
+      </div>
+    </div>
+
+    <p class="small" style="opacity:.72; margin-top:30px">
+      Full class schedule announced with our opening instructors.
+    </p>
+  </div>
+  <svg class="curve" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,120 L0,92 Q720,26 1440,92 L1440,120 Z" fill="#EFEAE1"/>
+  </svg>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing">
+  <div class="wrap">
+    <p class="eyebrow"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>Pricing</p>
+    <h2 class="sec-title">Start here.</h2>
+    <p class="lede" style="max-width:52ch">
+      Month to month. No contract. Cancel before your renewal date and that&#39;s it.
+    </p>
+
+    <div class="intro-offer">
+      <div class="io-main">
+        <p class="tagline">First time at Ora</p>
+        <h3>The ORA Intro &mdash; 3 Class Pack</h3>
+        <p>
+          Three classes. Two studios. Use them on mat, reformer, or a mix of
+          the two &mdash; whatever you want to try.
+        </p>
+      </div>
+      <div class="io-price">$69<em>Three classes &middot; first-timers only</em></div>
+    </div>
+
+    <div class="ptables">
+      <div class="ptable">
+        <h3>Mat studio</h3>
+        <p class="sub">Drop in</p>
+        <div class="prow"><span>Single Session</span><b>$32</b></div>
+        <p class="sub">Monthly</p>
+        <div class="prow"><span>Mat Essential &mdash; 4 a month</span><b>$109<i>$27 / class</i></b></div>
+        <div class="prow"><span>Mat Rhythm &mdash; 8 a month</span><b>$179<i>$22 / class</i></b></div>
+      </div>
+
+      <div class="ptable">
+        <h3>Reformer studio</h3>
+        <p class="sub">Drop in</p>
+        <div class="prow"><span>Single Session</span><b>$38</b></div>
+        <p class="sub">Monthly</p>
+        <div class="prow"><span>Reformer Essential &mdash; 4 a month</span><b>$129<i>$32 / class</i></b></div>
+        <div class="prow"><span>Reformer Rhythm &mdash; 8 a month</span><b>$209<i>$26 / class</i></b></div>
+      </div>
+    </div>
+
+    <div class="both-rooms">
+      <div>
+        <p class="tagline">Unlimited</p>
+        <h3>Founders only, for now</h3>
+        <p>
+          Right now unlimited only comes as a founding membership. Mat $199,
+          reformer $229, both studios $269 &mdash; locked for a year.
+        </p>
+      </div>
+      <a class="btn btn-fill" href="#founders">See founding rates</a>
+    </div>
+
+    <p class="pnote" style="margin-top:clamp(26px,3.4vw,38px)">
+      Cancel or reschedule free up to 12 hours before class. Everything else is in our
+      <a href="/terms.html" style="color:var(--burgundy)">Terms of Use</a>.
+    </p>
+
+    <a class="btn btn-fill" style="margin-top:clamp(22px,3vw,32px)" href="/buy.html">See all options &amp; buy</a>
+  </div>
+</section>
+
+
+
+<!-- ============ FOUNDING + TEACH ============ -->
+<!-- ============ FOUNDERS ============ -->
+<section id="founders" class="band-dark curve-out">
+  <div class="wrap">
+    <p class="eyebrow on-dark"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>Founding members</p>
+    <h2 class="sec-title">Lock your rate for a year.</h2>
+    <p class="lede" style="max-width:54ch; opacity:.84">
+      A limited number of founding memberships. Your rate holds for twelve
+      months. Once they&#39;re gone, standard rates apply.
+    </p>
+
+    <div class="ftiers">
+      <div class="ftier">
+        <h3>Founding Unlimited Mat</h3>
+        <div class="fprice">$199</div>
+        <p class="fwas">per month &middot; unlimited</p>
+        <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
+          Unlimited mat. $20 a month more than eight classes.
+        </p>
+      </div>
+
+      <div class="ftier">
+        <h3>Founding Unlimited Reformer</h3>
+        <div class="fprice">$229</div>
+        <p class="fwas">per month &middot; unlimited</p>
+        <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
+          Unlimited reformer. $20 a month more than eight classes.
+        </p>
+      </div>
+
+      <div class="ftier">
+        <h3>Founding Unlimited All-Access</h3>
+        <div class="fprice">$269</div>
+        <p class="fwas">per month &middot; unlimited</p>
+        <p style="font-size:13.5px; opacity:.8; margin:0 0 20px">
+          Both studios, unlimited.
+        </p>
+      </div>
+    </div>
+
+    <div class="fterms">
+      <div>
+        <span>Your rate</span>
+        <p>Locked for twelve months from the day you join.</p>
+      </div>
+      <div>
+        <span>First pick</span>
+        <p>Founders book class times before everyone else.</p>
+      </div>
+      <div>
+        <span>No commitment</span>
+        <p>Month to month. Cancel any time. The rate is a guarantee, not a contract.</p>
+      </div>
+    </div>
+
+    <a class="btn btn-light" style="margin-top:clamp(30px,4vw,44px)" href="/buy.html">Claim a founding spot</a>
+  </div>
+  <svg class="curve" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,120 L0,92 Q720,26 1440,92 L1440,120 Z" fill="#EFEAE1"/>
+  </svg>
+</section>
+
+<!-- ============ TEACH ============ -->
+<section id="teach-section">
+  <div class="wrap">
+    <p class="eyebrow"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>Now hiring</p>
+    <h2 class="sec-title">Teach at Ora.</h2>
+    <div class="forms" style="margin-top:26px">
+<div class="fcard" id="teach" style="scroll-margin-top:90px">
+        <p class="tagline">Now hiring · opening team</p>
+        <h3>Teach at ora</h3>
+        <p>
+          We're building our opening instructor team now — certified teachers who
+          cue form first and want a say in how a studio runs from day one.
+        </p>
+
+        <form id="teachForm" action="https://app.kit.com/forms/9743295/subscriptions" method="post" data-sv-form="9743295" novalidate>
+          <input type="hidden" name="tags[]" value="21664537">
+          <div style="position:absolute;left:-9999px;" aria-hidden="true">
+            <label for="t-url">Leave this blank</label>
+            <input id="t-url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="f">
+            <label for="t-name">Name</label>
+            <input id="t-name" name="fields[first_name]" type="text" autocomplete="name" required>
+          </div>
+          <div class="f">
+            <label for="t-email">Email</label>
+            <input id="t-email" name="email_address" type="email" autocomplete="email" required>
+          </div>
+          <div class="f">
+            <label for="t-cert">Certification</label>
+            <input id="t-cert" name="fields[certification]" type="text" placeholder="e.g. comprehensive, mat, reformer">
+          </div>
+          <div class="f">
+            <label for="t-note">What do you teach, and where have you taught</label>
+            <textarea id="t-note" name="fields[experience]"></textarea>
+          </div>
+          <button class="btn" type="submit">Send it over</button>
+          <p class="formnote" id="teachNote">
+            We read every one. Expect to hear back within a week.
+          </p>
+        </form>
+      </div>
+      <div>
+        <p class="lede" style="max-width:40ch">
+          If you&#39;re certified and you teach form first, we&#39;d like to hear
+          from you.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit" class="band-dark curve-out">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow on-dark"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>Visit</p>
+        <h2 class="sec-title">1459 SW Gatlin Blvd</h2>
+        <p class="lede" style="opacity:.82; max-width:38ch">
+          Gatlin Square, just west of I-95. Park right out front. If it&#39;s your
+          first class, come fifteen minutes early and we&#39;ll show you around.
+        </p>
+        <div class="shot shot-visit">
+          <img src="images/storefront.jpg" width="1600" height="1066" loading="lazy"
+               alt="The Ora Pilates Studios storefront at night, its illuminated wordmark above a lit entrance in Gatlin Square.">
+        </div>
+        <div class="map">
+          <!-- Swap the q= value if the pin lands off. Remove the filter in
+               .map iframe if you'd rather show full-colour Google. -->
+          <iframe
+            title="Map to ora studios, 1459 SW Gatlin Blvd, Port St. Lucie"
+            src="https://www.google.com/maps?q=1459+SW+Gatlin+Blvd+Unit+12,+Port+St.+Lucie,+FL+34953&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <div>
+        <div class="cblock">
+          <span>Address</span>
+          <p>ora studios<br>1459 SW Gatlin Blvd, Unit 12<br>Gatlin Square<br>Port St. Lucie, FL 34953</p>        </div>
+        <div class="cblock">
+          <span>Email</span>
+          <p><a href="mailto:info@orastudios.co">info@orastudios.co</a></p>
+        </div>
+        <div class="cblock">
+          <span>Phone</span>
+          <p><a href="tel:+17723334140">772-333-4140</a></p>
+        </div>
+        <div class="cblock">
+          <span>Follow</span>
+          <p><a href="https://www.instagram.com/orapilatesstudios/" target="_blank" rel="noopener">@orapilatesstudios</a></p>
+        </div>
+        <div class="cblock">
+          <span>Hours</span>
+          <div class="hours-row"><span>Monday &ndash; Friday</span><span class="pending">[HOURS]</span></div>
+          <div class="hours-row"><span>Saturday &amp; Sunday</span><span class="pending">[HOURS]</span></div>
+          <p class="small" style="opacity:.6; margin-top:12px">
+            Full class times on the <a href="/schedule.html" style="color:var(--wistful)">schedule</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <svg class="curve" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,120 L0,92 Q720,26 1440,92 L1440,120 Z" fill="#EFEAE1"/>
+  </svg>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow"><span class="star" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100,10 Q106,94 190,100 Q106,106 100,190 Q94,106 10,100 Q94,94 100,10 Z"/></svg></span>Frequently asked</p>
+    <h2 class="sec-title">Questions, answered</h2>
+
+    <div class="faq-cols">
+      <div>
+        <details class="q">
+          <summary>What is heated mat Pilates?</summary>
+          <div class="a">Heated mat Pilates combines classical and contemporary Pilates in a room warmed by infrared panels. Instead of heating the air, infrared warms your body directly for a comfortable, deep sweat and greater mobility.</div>
+        </details>
+        <details class="q">
+          <summary>What is reformer Pilates?</summary>
+          <div class="a">Reformer Pilates uses a spring-loaded carriage that adds both resistance and support to every movement. It's low-impact and endlessly adaptable — the same exercise can be made gentler or significantly harder just by changing the springs. Our reformer room is unheated, with nine machines and small classes.</div>
+        </details>
+        <details class="q">
+          <summary>Where is ora located?</summary>
+          <div class="a">1459 SW Gatlin Blvd, Unit 12, Gatlin Square, Port St. Lucie, FL 34953. Just off I-95 with free parking right outside the studio.</div>
+        </details>
+        <details class="q">
+          <summary>How do I book a class?</summary>
+          <div class="a">Book online through our <a href="/schedule.html" style="color:var(--burgundy)">schedule</a> or in the Ora app. Cancel free up to 12 hours before class.</div>
+        </details>
+      </div>
+
+      <div>
+        <details class="q">
+          <summary>Do you serve Tradition, St. Lucie West &amp; Stuart?</summary>
+          <div class="a">Yes. We're just off I-95 in Gatlin Square — about 10 minutes from Tradition and St. Lucie West, and around 25 minutes from Stuart.</div>
+        </details>
+        <details class="q">
+          <summary>I've never done Pilates. Can I start here?</summary>
+          <div class="a">Absolutely. Start with First Light, our three-class intro for $75 &mdash; it works in both rooms, so you can try heated mat and reformer before deciding. Tell the front desk it&#39;s your first class and arrive fifteen minutes early.</div>
+        </details>
+        <details class="q">
+          <summary>How do memberships work?</summary>
+          <div class="a">Memberships are month to month with no minimum term and no early-termination fee. You can cancel any time before your renewal date, in the app, by email, or at the front desk. If you&#39;re new, start with First Light &mdash; three classes for $69 &mdash; before choosing a membership. See <a href="#pricing" style="color:var(--burgundy)">pricing</a>.</div>
+        </details>
+        <details class="q">
+          <summary>What should I bring?</summary>
+          <div class="a">Grip socks are required for reformer classes. For heated mat classes, bring your own mat and towel. Bring a water bottle, and we'll have a chilled towel waiting for you after class. If you forget anything, we'll have studio essentials available for purchase in our retail shop.</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="mark" href="#top" style="color:var(--ballet)"><svg class="lockup" role="img" aria-label="ora studios, home"><use href="#ora-lockup"/></svg></a>
+        <p class="small" style="opacity:.74; margin-top:16px; max-width:26ch">
+          Heated mat &amp; reformer Pilates<br>
+          Gatlin Square, Port St. Lucie, Florida<br>
+          Opening fall 2026
+        </p>
+        <div class="urltag" style="margin-top:22px">
+          <span class="urltext">www.orastudios.co</span>
+          <span class="ramp" aria-hidden="true">
+            <i style="height:14%"></i><i style="height:20%"></i><i style="height:26%"></i>
+            <i style="height:32%"></i><i style="height:38%"></i><i style="height:44%"></i>
+            <i style="height:52%"></i><i style="height:60%"></i><i style="height:68%"></i>
+            <i style="height:76%"></i><i style="height:84%"></i><i style="height:92%"></i>
+          </span>
+        </div>
+      </div>
+      <div class="flinks">
+        <a href="#rooms">Classes</a>
+        <a href="/schedule.html">Schedule</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#founders">Founders</a>
+        <a href="#visit">Visit</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/privacy-request.html">Privacy requests</a>
+        <a href="/accessibility.html">Accessibility</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 ora studios. All rights reserved.</span>
+      <span>orastudios.co</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Local business structured data — helps Google understand the listing -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HealthAndBeautyBusiness",
+  "name":"ora studios",
+  "description":"Heated mat and reformer Pilates studio in Port St. Lucie, Florida. Two rooms, six days a week.",
+  "url":"https://orastudios.co",
+  "email":"info@orastudios.co",
+  "telephone":"+1-772-333-4140",
+  "priceRange":"$$",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"1459 SW Gatlin Blvd, Unit 12",
+    "addressLocality":"Port St. Lucie",
+    "addressRegion":"FL",
+    "postalCode":"34953",
+    "addressCountry":"US"
+  },
+  "areaServed":["Port St. Lucie","Tradition","St. Lucie West","Jensen Beach","Stuart"]
+}
+</script>
+
+<script>
+// mobile menu
+var t=document.getElementById('toggle'),m=document.getElementById('menu');
+t.addEventListener('click',function(){
+  var open=m.classList.toggle('open');
+  t.setAttribute('aria-expanded',open?'true':'false');
+});
+m.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){m.classList.remove('open');t.setAttribute('aria-expanded','false');}
+});
+
+/* --------------------------------------------------------------
+   FORM HANDLING
+   Both forms POST to Kit (endpoint is app.convertkit.com even
+   though the product is now called Kit). The Kit form must be
+   PUBLISHED or it silently rejects submissions.
+
+   We try a background request first so the visitor stays on the
+   page. If the browser blocks it, we fall back to a normal form
+   submit, which always works but navigates to Kit.
+   -------------------------------------------------------------- */
+function wire(formId,noteId,successMsg){
+  var f=document.getElementById(formId), note=document.getElementById(noteId);
+  if(!f||!note) return;
+  var btn=f.querySelector('button');
+  var defaultNote=note.textContent;
+  var bypass=false;
+
+  f.addEventListener('submit',function(e){
+    if(bypass) return;             // let the native submit through
+    e.preventDefault();
+
+    var trap=f.querySelector('input[name="website_url"]');
+    if(trap && trap.value) return; // bot
+
+    var email=f.querySelector('input[type=email]');
+    if(!email.value || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)){
+      note.textContent='Enter an email we can reach you at.';
+      email.focus(); return;
+    }
+
+    btn.disabled=true;
+    note.textContent='Sending…';
+
+    fetch(f.action,{
+      method:'POST',
+      body:new FormData(f),
+      headers:{'Accept':'application/json'}
+    })
+    .then(function(r){
+      if(!r.ok) throw new Error('rejected');
+      return r.json().catch(function(){ return {}; });
+    })
+    .then(function(data){
+      // Kit returns an error object rather than a failing status
+      if(data && data.error) throw new Error(data.error);
+      note.textContent=successMsg;
+      f.reset();
+    })
+    .catch(function(){
+      note.textContent=defaultNote;
+      btn.disabled=false;
+      bypass=true;
+      f.submit();                  // guaranteed delivery
+    });
+  });
+}
+wire('teachForm','teachNote',"Got it. We'll be in touch within a week.");
+</script>
+</body>
+</html>
